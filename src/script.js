@@ -8,14 +8,6 @@ const { sizes, camera, scene, canvas, controls, renderer } = init();
 
 camera.position.z = 3;
 
-const geometry = new THREE.BoxGeometry(1, 1, 1);
-const material = new THREE.MeshBasicMaterial({
-	color: 'gray',
-	wireframe: true,
-});
-const mesh = new THREE.Mesh(geometry, material);
-scene.add(mesh);
-
 const tick = () => {
 	controls.update();
 	renderer.render(scene, camera);

@@ -14,3 +14,26 @@ body {
     left: 0;
     outline: none;
 }
+
+.product-list {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.product-list ul {
+    list-style: none;
+}
+
+.product-list li {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.product-list li:hover {
+    background: #ddd;
+}
